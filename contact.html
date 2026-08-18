@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Kontoret</title>
+  <meta name="description" content="Book a free first meeting with Kontoret, or send us your question." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/kontoret/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Free, and honest</h1>
+        <p class="lede">The first meeting is free and without obligation. We will tell you what you need — and if it is not us, we will say so.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Office</dt>
+                <dd>Södra Förstadsgatan 21<br />211 43 Malmö<br />Sweden</dd>
+              </div>
+              <div class="row">
+                <dt>Hours</dt>
+                <dd>Mon–Fri 08:30–17:00<br />Phone answered until 16:30</dd>
+              </div>
+              <div class="row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+4640123456">+46 40 12 34 56</a></dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@kontoret-malmo.se">hej@kontoret-malmo.se</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">What do you need?</label>
+              <select id="cf-type">
+                <option value="first">First meeting</option>
+                <option value="bookkeeping">Bookkeeping</option>
+                <option value="payroll">Payroll</option>
+                <option value="taxes">Taxes</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Tell us about your business</label>
+              <textarea id="cf-message" placeholder="What do you do, and what are you looking for?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Request a meeting</button>
+            <p class="form-note">We confirm within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
