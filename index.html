@@ -16,22 +16,48 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
-        <img src="/img/hero-desk.jpg" alt="Calculator with glasses and folders on an office desk" width="1800" height="1201" />
-      </div>
-      <div class="hero-copy container">
-        
-        <h1>Your books, <em>in good hands</em></h1>
-        <p class="lede">Accounting for small business, Malmö, Est. 1998. Kontoret is an accounting firm for the businesses that make Malmö work — bakeries, builders, studios, and shops. We do bookkeeping, payroll, and taxes, and we answer the phone.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./services.html">Our services</a>
-          <a class="btn btn-ghost" href="#how">How it works</a>
+    <section class="hero hero-ledger">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <h1>Your books, <em>in good hands</em></h1>
+          <p class="lede">Accounting for small business, Malmö, Est. 1998. Kontoret is an accounting firm for the businesses that make Malmö work — bakeries, builders, studios, and shops. We do bookkeeping, payroll, and taxes, and we answer the phone.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./services.html">Our services</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <div class="hero-side">
+          <div class="hero-ledger-list" role="list" aria-label="Services and prices">
+            <a class="ledger-row" href="./services.html" role="listitem">
+              <span class="ledger-text">
+                <span class="ledger-name">Bookkeeping</span>
+                <span class="ledger-desc">Monthly, quarterly, or whenever you need it. Receipts by photo, books by us.</span>
+              </span>
+              <span class="ledger-price">From SEK 1,200 / month</span>
+            </a>
+            <a class="ledger-row" href="./services.html" role="listitem">
+              <span class="ledger-text">
+                <span class="ledger-name">Payroll</span>
+                <span class="ledger-desc">Wages, holiday pay, and the reports — done on time, every time.</span>
+              </span>
+              <span class="ledger-price">From SEK 90 / employee / month</span>
+            </a>
+            <a class="ledger-row" href="./services.html" role="listitem">
+              <span class="ledger-text">
+                <span class="ledger-name">Taxes</span>
+                <span class="ledger-desc">Declarations, VAT, and the questions you are afraid to ask. We ask them for you.</span>
+              </span>
+              <span class="ledger-price">From SEK 2,500 / year</span>
+            </a>
+          </div>
+          <div class="hero-inset">
+            <img src="/img/hero-desk.jpg" alt="Calculator with glasses and folders on an office desk" width="1800" height="1201" />
+          </div>
         </div>
       </div>
     </section>
