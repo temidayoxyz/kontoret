@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Kontoret Redovisning AB · Malmö</span>
+      <span class="footer-copy">© 2026 Kontoret Redovisning AB, Malmö</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/kontoret" target="_blank" rel="noopener noreferrer" aria-label="Kontoret on GitHub">
         ${GH_ICON} temidayoxyz/kontoret
       </a>
