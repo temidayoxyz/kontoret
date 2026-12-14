@@ -4,11 +4,12 @@
   --surface: #F8F4EC;
   --ink: #26221A;
   --ink-soft: #554E40;
-  --ink-mute: #948A75;
+  --ink-mute: #6B6353;
   --green: #2F4A3A;
   --green-hover: #263D30;
   --green-deep: #1F3328;
   --gold: #B08D3A;
+  --gold-deep: #786028;
   --rule: #D8CFBC;
   --rule-dark: #4A6A54;
   --serif: 'IBM Plex Serif', Georgia, serif;
@@ -68,14 +69,6 @@ ul { list-style: none; }
   margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
-}
-
-.kicker {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.24em;
-  color: var(--gold);
-  margin-bottom: 1rem;
 }
 
 .lede {
@@ -272,7 +265,6 @@ ul { list-style: none; }
   padding-bottom: clamp(3rem, 7vw, 5.5rem);
 }
 
-.hero-copy .kicker { color: #D8BC72; }
 
 .hero-copy h1 {
   font-family: var(--serif);
@@ -398,7 +390,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  color: var(--gold);
+  color: var(--gold-deep);
 }
 
 .serv-card h3 {
@@ -431,7 +423,6 @@ ul { list-style: none; }
 
 @media (max-width: 860px) { .how-grid { grid-template-columns: 1fr; } }
 
-.section-green .kicker { color: #D8BC72; }
 
 .how-copy h2 {
   font-family: var(--serif);
@@ -612,7 +603,6 @@ ul { list-style: none; }
   padding-bottom: clamp(4rem, 8vw, 7rem);
 }
 
-.band-copy .kicker { color: #D8BC72; }
 
 .band-copy h2 {
   font-family: var(--serif);
@@ -637,7 +627,6 @@ ul { list-style: none; }
   text-align: center;
 }
 
-.section-green .kicker { color: #D8BC72; }
 
 .cta-panel h2 {
   font-family: var(--serif);
@@ -861,7 +850,7 @@ ul { list-style: none; }
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  color: var(--gold);
+  color: var(--gold-deep);
   margin-bottom: 0.3rem;
 }
 
